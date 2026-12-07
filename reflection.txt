@@ -1,0 +1,5 @@
+The non-depression file has 5118 posts and the depression file has 2378 posts after cleaning, which is 2.15 times more.
+
+For word and character counts respectively, the non-depression file has 88.2 and 469.0 while the depression has 42.6 and 225.5, which is 2.07 times more.
+
+The cleaning decisions I made were removing URLs, extra whitespace, empty posts, and case-insensitive duplicates. Treating each line as a post splits multi-paragraph posts and makes the averages smaller. Deduplication also drops repeated short replies, which lowers post counts and slightly raises averages.
